@@ -1,0 +1,3 @@
+export const HEARTBEAT_INTERVAL_MS = 120_000;
+export const HEARTBEAT_JITTER_MS = 5000;
+export const ONLINE_TIMEOUT_MS = 150_000;

@@ -1,0 +1,14 @@
+"use client";
+
+import { useContext } from "react";
+import { UserContext } from "@/components/providers/user";
+
+export function useUserContext() {
+  const context = useContext(UserContext);
+
+  if (!context) {
+    throw new Error("useUser must be used within an UserProvider");
+  }
+
+  return context;
+}
