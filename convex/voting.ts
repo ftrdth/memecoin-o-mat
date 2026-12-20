@@ -62,7 +62,374 @@ export const SPECIES_POOLS = [
     option("duck", "🦆", "Duck", "An original duck mascot"),
     option("penguin", "🐧", "Penguin", "An original penguin mascot"),
   ],
+  [
+    option(
+      "human",
+      "👤",
+      "Human",
+      "An entirely fictional person, not a real individual, celebrity, or existing meme character"
+    ),
+    option(
+      "doomer",
+      "😞",
+      "Doomer",
+      "An original doomer mascot with tired eyes and a heavy comic mood, not Wojak or any existing doomer character"
+    ),
+    option("alien", "👽", "Alien", "An original alien mascot"),
+    option("robot", "🤖", "Robot", "An original robot mascot"),
+  ],
+  [
+    option("hamster", "🐹", "Hamster", "An original hamster mascot"),
+    option("owl", "🦉", "Owl", "An original owl mascot"),
+    option("shark", "🦈", "Shark", "An original shark mascot"),
+    option(
+      "bull",
+      "🐂",
+      "Bull",
+      "An original bull mascot, comic character only, no market promises"
+    ),
+  ],
+  [
+    option(
+      "bear",
+      "🐻",
+      "Bear",
+      "An original bear mascot, comic character only, no market promises"
+    ),
+    option(
+      "whale",
+      "🐋",
+      "Whale",
+      "An original whale mascot, comic character only, no market promises"
+    ),
+    option("fox", "🦊", "Fox", "An original fox mascot"),
+    option("sloth", "🦥", "Sloth", "An original sloth mascot"),
+  ],
+  [
+    option(
+      "panda",
+      "🐼",
+      "Panda",
+      "An original panda mascot inspired by viral China zoo animals, not a named real animal or existing meme character"
+    ),
+    option(
+      "capybara",
+      "🦫",
+      "Capybara",
+      "An original capybara mascot inspired by viral China zoo animals, not a named real animal or existing meme character"
+    ),
+    option(
+      "red_panda",
+      "🧡",
+      "Red panda",
+      "An original red panda mascot inspired by viral China zoo animals, not a named real animal or existing meme character"
+    ),
+    option(
+      "goldfish",
+      "🐟",
+      "Goldfish",
+      "An original goldfish mascot inspired by viral China animal memes, not a named real animal or existing meme character"
+    ),
+  ],
+  [
+    option("dragon", "🐉", "Dragon", "An original dragon mascot"),
+    option("snake", "🐍", "Snake", "An original snake mascot"),
+    option("horse", "🐴", "Horse", "An original horse mascot"),
+    option("rabbit", "🐰", "Rabbit", "An original rabbit mascot"),
+  ],
+  [
+    option("hippo", "🦛", "Hippo", "An original hippo mascot"),
+    option("squirrel", "🐿️", "Squirrel", "An original squirrel mascot"),
+    option("pig", "🐷", "Pig", "An original pig mascot"),
+    option("rooster", "🐓", "Rooster", "An original rooster mascot"),
+  ],
 ] as const satisfies readonly FourOptions[];
+
+export const PERSONALITY_POOLS = [
+  [
+    option("unhinged", "🤡", "Unhinged"),
+    option("innocent", "😇", "Innocent"),
+    option("delusional", "🥴", "Delusional"),
+    option("evil", "😈", "Evil", "Cartoonishly villainous"),
+  ],
+  [
+    option("paranoid", "😰", "Paranoid", "A paranoid comic personality"),
+    option("smug", "😏", "Smug", "A smug comic personality"),
+    option("desperate", "😩", "Desperate", "A desperate comic personality"),
+    option("unbothered", "🗿", "Unbothered", "An unbothered comic personality"),
+  ],
+  [
+    option("gigabrain", "🧠", "Gigabrain", "A self-serious comic genius"),
+    option("smoothbrain", "🫠", "Smoothbrain", "A comic smoothbrain"),
+    option("feral", "🦷", "Feral", "A feral comic personality"),
+    option("polite", "🫡", "Polite", "Aggressively polite as a comic bit"),
+  ],
+  [
+    option(
+      "main_character",
+      "🌟",
+      "Main character",
+      "Treats every moment like the main character"
+    ),
+    option("lurker", "👀", "Lurker", "A silent lurker comic personality"),
+    option("menace", "😼", "Menace", "A pint-sized comic menace"),
+    option(
+      "soft",
+      "🥺",
+      "Soft",
+      "A soft, easily overwhelmed comic personality"
+    ),
+  ],
+] as const satisfies readonly FourOptions[];
+
+export const APPEARANCE_POOLS = [
+  [
+    option("cute", "🎀", "Cute"),
+    option("cursed", "💀", "Cursed"),
+    option("buff", "💪", "Buff"),
+    option(
+      "dripped",
+      "🕶️",
+      "Dripped",
+      "Flashy streetwear drip that stays readable at avatar size"
+    ),
+  ],
+  [
+    option("chubby", "🍔", "Chubby", "A chubby mascot silhouette"),
+    option("gaunt", "🦴", "Gaunt", "A gaunt, hollow-cheeked mascot"),
+    option(
+      "tiny",
+      "🐜",
+      "Tiny",
+      "A tiny mascot that still reads at avatar size"
+    ),
+    option("huge", "🦣", "Huge", "A huge mascot cropped into a square avatar"),
+  ],
+  [
+    option("sleepy", "😴", "Sleepy", "Heavy eyelids and a sleepy pose"),
+    option("sweaty", "💦", "Sweaty", "Visibly sweaty as a comic look"),
+    option(
+      "laser_eyes",
+      "🔴",
+      "Laser eyes",
+      "Glowing laser eyes as a signature PFP detail"
+    ),
+    option(
+      "hooded",
+      "🧥",
+      "Hooded",
+      "Wears a hoodie pulled up around the face"
+    ),
+  ],
+  [
+    option("bald", "🥚", "Bald", "A bald mascot with a readable silhouette"),
+    option("masked", "😷", "Masked", "Wears a simple face mask or bandana"),
+    option("glowing", "✨", "Glowing", "A softly glowing mascot"),
+    option("melting", "🫠", "Melting", "A melting, slightly cursed silhouette"),
+  ],
+] as const satisfies readonly FourOptions[];
+
+export const VICE_POOLS = [
+  [
+    option(
+      "charts",
+      "📈",
+      "Charts",
+      "Obsessed with staring at charts as a comic personality trait, no investment promises"
+    ),
+    option(
+      "shitposting",
+      "📱",
+      "Shitposting",
+      "Compulsively shitposts as a comic personality trait"
+    ),
+    option(
+      "hopium",
+      "🎈",
+      "Hopium",
+      "Irrational comic optimism, no investment promises"
+    ),
+    option(
+      "jeeting",
+      "🏃",
+      "Jeeting",
+      "Panic-sells as a comic personality trait, no trading advice"
+    ),
+  ],
+  [
+    option(
+      "leverage",
+      "📉",
+      "Leverage",
+      "Obsessed with leverage as a comic personality trait, no trading advice"
+    ),
+    option(
+      "copium",
+      "😮‍💨",
+      "Copium",
+      "Huffs copium as a comic personality trait, no investment promises"
+    ),
+    option(
+      "fomo",
+      "😨",
+      "FOMO",
+      "Chronic FOMO as a comic personality trait, no trading advice"
+    ),
+    option(
+      "doomscroll",
+      "📜",
+      "Doomscroll",
+      "Doomscrolls as a comic personality trait"
+    ),
+  ],
+  [
+    option(
+      "apeing",
+      "🦍",
+      "Apeing",
+      "Apes into everything as a comic personality trait, no trading advice"
+    ),
+    option(
+      "farming",
+      "🌾",
+      "Farming",
+      "Farms points and airdrops as a comic personality trait, no investment promises"
+    ),
+    option(
+      "sniping",
+      "🎯",
+      "Sniping",
+      "Tries to be first as a comic personality trait, no trading advice"
+    ),
+    option(
+      "revenge",
+      "😤",
+      "Revenge",
+      "Revenge-trades as a comic personality trait, no trading advice"
+    ),
+  ],
+  [
+    option(
+      "caffeine",
+      "☕",
+      "Caffeine",
+      "Runs on caffeine as a comic personality trait"
+    ),
+    option(
+      "all_nighter",
+      "🌙",
+      "All-nighter",
+      "Pulls all-nighters as a comic personality trait"
+    ),
+    option(
+      "reply_guy",
+      "💬",
+      "Reply guy",
+      "A compulsive reply guy as a comic personality trait"
+    ),
+    option(
+      "touch_grass",
+      "🌱",
+      "Touch grass",
+      "Keeps promising to touch grass as a comic personality trait"
+    ),
+  ],
+] as const satisfies readonly FourOptions[];
+
+export const ART_STYLE_POOLS = [
+  [
+    option("ms_paint", "🖍️", "MS Paint"),
+    option("bad_3d", "🗿", "Bad 3D"),
+    option("pixel_art", "👾", "Pixel art"),
+    option(
+      "claymation",
+      "🧱",
+      "Claymation",
+      "Handmade clay figure with fingerprint texture, like a stop-motion still"
+    ),
+  ],
+  [
+    option(
+      "rage_comic",
+      "😡",
+      "Rage comic",
+      "Crude black-and-white rage-comic line art with an original face"
+    ),
+    option(
+      "anime",
+      "🌸",
+      "Anime",
+      "Bold anime mascot illustration with an original character"
+    ),
+    option(
+      "sticker",
+      "🏷️",
+      "Sticker",
+      "Die-cut sticker mascot with a thick outline, readable at avatar size"
+    ),
+    option("crayon", "✏️", "Crayon", "Waxy crayon drawing with visible strokes"),
+  ],
+  [
+    option(
+      "low_poly",
+      "🔷",
+      "Low poly",
+      "Chunky low-poly 3D mascot with readable facets"
+    ),
+    option(
+      "comic_book",
+      "💥",
+      "Comic book",
+      "Bold comic-book inks, halftone, and a strong silhouette"
+    ),
+    option(
+      "spray_paint",
+      "🎨",
+      "Spray paint",
+      "Street spray-paint mascot with drips and a clear silhouette"
+    ),
+    option(
+      "felt",
+      "🧶",
+      "Felt",
+      "Handmade felt puppet with visible stitching, like a craft still"
+    ),
+  ],
+  [
+    option(
+      "deep_fried",
+      "🍟",
+      "Deep fried",
+      "Deep-fried meme image with crunchy compression, still an original mascot"
+    ),
+    option(
+      "glitch",
+      "📡",
+      "Glitch",
+      "Glitch-art mascot with RGB splits, still readable at avatar size"
+    ),
+    option(
+      "vaporwave",
+      "🌴",
+      "Vaporwave",
+      "Vaporwave mascot with neon dusk colors and a clear silhouette"
+    ),
+    option(
+      "paper_cut",
+      "✂️",
+      "Paper cut",
+      "Layered paper-cut mascot with clean shapes and a strong silhouette"
+    ),
+  ],
+] as const satisfies readonly FourOptions[];
+
+export const CORE_TRAIT_POOLS = {
+  species: SPECIES_POOLS,
+  personality: PERSONALITY_POOLS,
+  appearance: APPEARANCE_POOLS,
+  vice: VICE_POOLS,
+  art_style: ART_STYLE_POOLS,
+} as const;
 
 export const CORE_CATEGORIES = [
   {
@@ -75,75 +442,25 @@ export const CORE_CATEGORIES = [
     key: "personality",
     emoji: "🧠",
     label: "Personality",
-    options: [
-      option("unhinged", "🤡", "Unhinged"),
-      option("innocent", "😇", "Innocent"),
-      option("delusional", "🥴", "Delusional"),
-      option("evil", "😈", "Evil", "Cartoonishly villainous"),
-    ],
+    options: PERSONALITY_POOLS[0],
   },
   {
     key: "appearance",
     emoji: "👀",
     label: "Appearance",
-    options: [
-      option("cute", "🎀", "Cute"),
-      option("cursed", "💀", "Cursed"),
-      option("buff", "💪", "Buff"),
-      option(
-        "dripped",
-        "🕶️",
-        "Dripped",
-        "Flashy streetwear drip that stays readable at avatar size"
-      ),
-    ],
+    options: APPEARANCE_POOLS[0],
   },
   {
     key: "vice",
     emoji: "🎰",
     label: "Vice",
-    options: [
-      option(
-        "charts",
-        "📈",
-        "Charts",
-        "Obsessed with staring at charts as a comic personality trait, no investment promises"
-      ),
-      option(
-        "shitposting",
-        "📱",
-        "Shitposting",
-        "Compulsively shitposts as a comic personality trait"
-      ),
-      option(
-        "hopium",
-        "🎈",
-        "Hopium",
-        "Irrational comic optimism, no investment promises"
-      ),
-      option(
-        "jeeting",
-        "🏃",
-        "Jeeting",
-        "Panic-sells as a comic personality trait, no trading advice"
-      ),
-    ],
+    options: VICE_POOLS[0],
   },
   {
     key: "art_style",
     emoji: "🎨",
     label: "Art style",
-    options: [
-      option("ms_paint", "🖍️", "MS Paint"),
-      option("bad_3d", "🗿", "Bad 3D"),
-      option("pixel_art", "👾", "Pixel art"),
-      option(
-        "claymation",
-        "🧱",
-        "Claymation",
-        "Handmade clay figure with fingerprint texture, like a stop-motion still"
-      ),
-    ],
+    options: ART_STYLE_POOLS[0],
   },
 ] as const satisfies readonly VotingCategory[];
 
@@ -385,6 +702,38 @@ export const MAX_GENERATION_ATTEMPTS = 3;
 export const GENERATION_RETRY_DELAY_MS = 2000;
 export const MAX_VOTES_PER_ROUND = 6;
 
+const poolForRound = (
+  pools: readonly FourOptions[],
+  roundNumber: number
+): FourOptions => {
+  const pool = pools[(roundNumber - 1) % pools.length];
+  if (!pool) {
+    throw new Error("Trait pool is missing.");
+  }
+  return pool;
+};
+
+const poolsForCoreCategory = (
+  key: string
+): readonly FourOptions[] | undefined => {
+  if (key === "species") {
+    return SPECIES_POOLS;
+  }
+  if (key === "personality") {
+    return PERSONALITY_POOLS;
+  }
+  if (key === "appearance") {
+    return APPEARANCE_POOLS;
+  }
+  if (key === "vice") {
+    return VICE_POOLS;
+  }
+  if (key === "art_style") {
+    return ART_STYLE_POOLS;
+  }
+  return undefined;
+};
+
 export const getRoundCategories = (roundNumber: number): VotingCategory[] => {
   const wildcardIndex = (roundNumber - 1) % WILDCARD_CATEGORIES.length;
   const wildcard = WILDCARD_CATEGORIES[wildcardIndex];
@@ -392,17 +741,13 @@ export const getRoundCategories = (roundNumber: number): VotingCategory[] => {
     throw new Error("Wildcard category is missing.");
   }
 
-  const speciesPoolIndex = (roundNumber - 1) % SPECIES_POOLS.length;
-  const speciesOptions = SPECIES_POOLS[speciesPoolIndex];
-  if (!speciesOptions) {
-    throw new Error("Species pool is missing.");
-  }
-
-  const core = CORE_CATEGORIES.map((category) =>
-    category.key === "species"
-      ? { ...category, options: speciesOptions }
-      : category
-  );
+  const core = CORE_CATEGORIES.map((category) => {
+    const pools = poolsForCoreCategory(category.key);
+    if (!pools) {
+      return category;
+    }
+    return { ...category, options: poolForRound(pools, roundNumber) };
+  });
 
   return [...core, wildcard];
 };

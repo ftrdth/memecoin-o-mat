@@ -22,7 +22,7 @@ Voting and generation run while at least one person is watching. If the room goe
 ## Features
 
 - **Live voting.** Six categories per round, four options each, live tallies, and a 30-second clock.
-- **Rotating DNA.** Five core categories appear every round. Species options rotate between two pools. A wildcard category rotates through the catalog.
+- **Rotating DNA.** Five core categories appear every round. Each core category rotates through its own option pools. A wildcard category rotates through the catalog.
 - **AI invention.** Grok writes a unique name and ticker, a short description, and a square mascot image from the winning traits.
 - **Live feed.** Finished coins show up with mascot, name, ticker, description, and age. Older coins load as you scroll.
 - **Optional Pump.fun launch.** Connect a wallet, optionally set a first buy, and sign the transaction. The site never takes custody of funds.
@@ -43,17 +43,15 @@ Open **Vote & Chat** and use the Vote tab.
 - Ties, and categories with no votes, are broken by a round-specific shuffled order.
 - The six winning traits become the creative DNA for the next coin.
 
-Core categories:
+Core categories rotate through these pools from round to round:
 
-| Category    | Options                                                                   |
-| ----------- | ------------------------------------------------------------------------- |
-| Species     | Two rotating pools: Frog, Dog, Cat, Monkey / Raccoon, Goat, Duck, Penguin |
-| Personality | Unhinged, Innocent, Delusional, Evil                                      |
-| Appearance  | Cute, Cursed, Buff, Dripped                                               |
-| Vice        | Charts, Shitposting, Hopium, Jeeting                                      |
-| Art style   | MS Paint, Bad 3D, Pixel art, Claymation                                   |
-
-Odd-numbered rounds use the first species pool. Even-numbered rounds use the second.
+| Category    | Rotating pools |
+| ----------- | -------------- |
+| Species     | Frog, Dog, Cat, Monkey / Raccoon, Goat, Duck, Penguin / Human, Doomer, Alien, Robot / Hamster, Owl, Shark, Bull / Bear, Whale, Fox, Sloth / Panda, Capybara, Red panda, Goldfish / Dragon, Snake, Horse, Rabbit / Hippo, Squirrel, Pig, Rooster |
+| Personality | Unhinged, Innocent, Delusional, Evil / Paranoid, Smug, Desperate, Unbothered / Gigabrain, Smoothbrain, Feral, Polite / Main character, Lurker, Menace, Soft |
+| Appearance  | Cute, Cursed, Buff, Dripped / Chubby, Gaunt, Tiny, Huge / Sleepy, Sweaty, Laser eyes, Hooded / Bald, Masked, Glowing, Melting |
+| Vice        | Charts, Shitposting, Hopium, Jeeting / Leverage, Copium, FOMO, Doomscroll / Apeing, Farming, Sniping, Revenge / Caffeine, All-nighter, Reply guy, Touch grass |
+| Art style   | MS Paint, Bad 3D, Pixel art, Claymation / Rage comic, Anime, Sticker, Crayon / Low poly, Comic book, Spray paint, Felt / Deep fried, Glitch, Vaporwave, Paper cut |
 
 Wildcard categories rotate in this order, then repeat: Degen job, Habitat, Superpower, Backstory, Cope, Intelligence, Prop, Darkest secret, Era, Life goal, Catchphrase, Vibe.
 

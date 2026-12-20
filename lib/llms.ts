@@ -2,9 +2,9 @@ import type { VotingCategory } from "@/convex/voting";
 import {
   CATEGORIES_PER_ROUND,
   CORE_CATEGORIES,
+  CORE_TRAIT_POOLS,
   MAX_GENERATION_ATTEMPTS,
   OPTIONS_PER_CATEGORY,
-  SPECIES_POOLS,
   VOTING_DURATION_MS,
   WILDCARD_CATEGORIES,
 } from "@/convex/voting";
@@ -24,10 +24,19 @@ const formatOption = (option: VotingCategory["options"][number]) =>
 const formatCategory = (category: VotingCategory) =>
   `- ${category.emoji} **${category.label}**: ${category.options.map(formatOption).join(", ")}`;
 
-const formatSpeciesPool = (
-  pool: (typeof SPECIES_POOLS)[number],
-  index: number
-) => `- Pool ${index + 1}: ${pool.map(formatOption).join(", ")}`;
+const formatPool = (pool: VotingCategory["options"], index: number) =>
+  `- Pool ${index + 1}: ${pool.map(formatOption).join(", ")}`;
+
+const formatCoreCategoryPools = (category: VotingCategory) => {
+  const pools =
+    Object.entries(CORE_TRAIT_POOLS).find(
+      ([key]) => key === category.key
+    )?.[1] ?? [];
+  return [
+    `- ${category.emoji} **${category.label}**: one of the ${pools.length} rotating pools below`,
+    pools.map(formatPool).join("\n"),
+  ].join("\n");
+};
 
 export const llmsTextResponse = (body: string) =>
   new Response(body.endsWith("\n") ? body : `${body}\n`, {
@@ -138,18 +147,11 @@ Open **Vote & Chat** and use the Vote tab.
 - If a category received no votes, the same tie-break order chooses the winner.
 - The six winning traits become the creative DNA for the next generated coin.
 
-Core categories appear in every round:
+Core categories appear in every round. Each core category rotates through its own pools from round to round:
 
-- 🧬 **Species**: one of the two rotating pools below
-${CORE_CATEGORIES.filter((category) => category.key !== "species")
-  .map(formatCategory)
-  .join("\n")}
+${CORE_CATEGORIES.map(formatCoreCategoryPools).join("\n\n")}
 
-Species options rotate between two pools:
-
-${SPECIES_POOLS.map(formatSpeciesPool).join("\n")}
-
-Odd-numbered rounds use pool 1. Even-numbered rounds use pool 2. Species mascots are original characters.
+Species mascots are original characters. Human, doomer, alien, and robot mascots are original fictional characters.
 
 The sixth category is a wildcard. Wildcards rotate in this order, then repeat:
 

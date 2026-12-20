@@ -17,12 +17,12 @@ const TEXT_MODEL = "grok-4.7";
 const IMAGE_MODEL = "grok-imagine-image";
 const MAX_ATTEMPTS = 3;
 const draftSchema = memecoinMetadataSchema.extend({
-  imagePrompt: z.string().trim().min(10).max(500),
+  imagePrompt: z.string().trim().min(10).max(400),
 });
 
 const instructions = [
   "Invent one funny, original fictional memecoin with an iconic, memorable mascot.",
-  "Combine all winning DNA traits into one coherent, absurd character. If a specific animal is selected, use that animal.",
+  "Combine all winning DNA traits into one coherent, absurd character. If a specific species is selected, use that species. Human, doomer, alien, and robot mascots are original fictional characters.",
   "Generate a name (1–32 characters), symbol (1–10 uppercase A–Z or 0–9 characters), description (max 200 characters), and visual prompt (max 400 characters).",
   "Develop the name and symbol together. Use a memorable word, nickname, compound, or pun directly related to the name. Avoid mechanical abbreviations and truncation. Rename the coin if necessary.",
   "Make the concept funny, distinctive, recognizable, and shareable.",

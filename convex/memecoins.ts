@@ -90,7 +90,6 @@ export const activeGeneration = query({
   returns: v.union(
     v.null(),
     v.object({
-      createdAt: v.number(),
       threadId: v.string(),
       draft: v.union(coinDraft, v.null()),
     })
@@ -103,7 +102,6 @@ export const activeGeneration = query({
     const generation = await currentGeneration(ctx);
     return generation
       ? {
-          createdAt: generation._creationTime,
           threadId: generation.threadId,
           draft: generation.draft ?? null,
         }

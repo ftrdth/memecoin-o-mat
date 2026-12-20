@@ -255,7 +255,7 @@ const MemeCoinCard = ({
               ) : (
                 <Skeleton
                   aria-hidden="true"
-                  className="h-5.5 w-32 max-w-full rounded-md"
+                  className="h-5.5 w-22.5 max-w-full rounded-md"
                 />
               )}
               {symbol ? (
@@ -265,7 +265,7 @@ const MemeCoinCard = ({
               ) : (
                 <Skeleton
                   aria-hidden="true"
-                  className="h-5 w-14 rounded-full"
+                  className="h-5 w-23.75 rounded-full"
                 />
               )}
             </div>
@@ -277,12 +277,12 @@ const MemeCoinCard = ({
             {status && createdAt === undefined && (
               <Skeleton
                 aria-hidden="true"
-                className="mt-1.5 h-3 w-8 shrink-0 rounded-sm"
+                className="mt-1.5 h-3 w-10 shrink-0 rounded-sm"
               />
             )}
           </div>
           {!!description && (
-            <p className="text-muted-foreground max-w-105 text-sm leading-relaxed text-balance wrap-break-word">
+            <p className="text-muted-foreground max-w-100 text-sm leading-relaxed text-balance wrap-break-word">
               {description}
             </p>
           )}
@@ -290,7 +290,6 @@ const MemeCoinCard = ({
             <div aria-hidden="true" className="max-w-105 space-y-2 py-1">
               <Skeleton className="h-3.5 w-full rounded-sm" />
               <Skeleton className="h-3.5 w-11/12 rounded-sm" />
-              <Skeleton className="h-3.5 w-full rounded-sm" />
               <Skeleton className="h-3.5 w-3/4 rounded-sm" />
             </div>
           )}
@@ -353,11 +352,9 @@ const LiveMemeCoin = ({
   const name = draft.name ?? "";
   const symbol = draft.symbol?.toUpperCase() ?? "";
   const description = draft.description ?? "";
-  const identityReady = Boolean(name && symbol && description);
 
   return (
     <MemeCoinCard
-      createdAt={identityReady ? generation.createdAt : undefined}
       description={description}
       image={null}
       name={name}
